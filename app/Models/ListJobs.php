@@ -7,7 +7,6 @@ use Illuminate\Database\Eloquent\Model;
 
 class ListJobs extends Model
 {
-    /** @use HasFactory<ListJobsFactory> */
     use HasFactory;
 
     protected $table = 'list_jobs';
